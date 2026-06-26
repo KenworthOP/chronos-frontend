@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chronos Rating System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="app">
+
+    <aside id="sidebar">
+
+        <h1>CHRONOS</h1>
+
+        <button onclick="showPage('Dashboard')">Dashboard</button>
+        <button onclick="showPage('Leaderboards')">Leaderboards</button>
+        <button onclick="showPage('Player Profiles')">Player Profiles</button>
+        <button onclick="showPage('Match History')">Match History</button>
+
+	<button id="loginButton" onclick="adminLogin()">
+    		Admin Login
+	</button>
+
+        <button id="adminButton" onclick="showPage('Admin Panel')" style="display:none;">
+    		Admin Panel
+	</button>
+
+	<button id="logoutButton" onclick="adminLogout()" style="display:none;">
+    		Logout
+	</button>
+
+    </aside>
+
+    <main id="content">
+        <h2>Loading...</h2>
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
